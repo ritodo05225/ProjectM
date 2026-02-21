@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProjectM</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <video autoplay muted loop id="myVideo" disablepictureinpicture>
+        <source src="Background.mp4" type="video/mp4">
+    </video>    
+    
+    <div class="content">
+        <style>
+            h1 
+            { 
+                position: absolute;
+                top: 0%;
+                left: 50%;
+                transform: translateX(-50%);
+            }
+        </style>
+        <h1>DragLink</h1>
+
+        <div class="upload" id="dropzone">
+            
+            <p>Drag and drop your file here</p>
+        </div>
+
+        <input type="file" id="fileInput" accept="image/png, image/jpeg" hidden>
+
+    </div>
+
+</body>
+</html>
