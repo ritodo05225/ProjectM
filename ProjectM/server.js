@@ -10,9 +10,9 @@ app.use(cors());
 app.use(express.json());
 
 cloudinary.config({
-  cloud_name: process.env.CLOUD_NAME,
-  api_key: process.env.CLOUD_API_KEY,
-  api_secret: process.env.CLOUD_API_SECRET
+  cloud_name: "dyk12hblu",
+  api_key: "855342315931513",
+  api_secret: "NyKaekBR2GYxYuHBBgTOKct2NQU"
 });
 
 const storage = new CloudinaryStorage({
